@@ -4,7 +4,7 @@
 
 [Download the scenery ZIP](https://github.com/Devinci297/GOSS-Saint-Louis-MSFS2024/releases/download/v0.1.17/GOSS-Saint-Louis-MSFS2024-0.1.17.zip) · [Release notes](https://github.com/Devinci297/GOSS-Saint-Louis-MSFS2024/releases/tag/v0.1.17) · [SHA-256](SHA256.txt)
 
-![A passenger with a suitcase in the Saint-Louis check-in hall](gallery/01-Check-in.png)
+![Saint-Louis International Airport seen from the apron](gallery/03-Terminal.png)
 
 Choose **GOSS** in the flight planner and start at one of the three numbered stands. Across the apron, the glass terminal looks into the check-in hall. Inside, four counters face the queue lanes. Follow the windows toward the wood-paneled Salon Saint-Louis to find passengers waiting for departure.
 
@@ -19,7 +19,21 @@ The scenery includes runway 18/36, taxi routes and apron markings, a furnished c
 
 Requires MSFS 2024 version 1.9.36 or later. No separate scenery libraries are required. For simulation only. Some building details, interiors and vehicle positions are interpretations.
 
-![Passengers seated in the Salon Saint-Louis lounge](gallery/02-Salon.png)
+## Screenshot gallery
+
+| Runway 18/36 | Passenger apron |
+| --- | --- |
+| ![Runway 18/36](gallery/11-Runway.png) | ![Passenger apron](gallery/10-Apron.png) |
+| **Airport entrance** | **Terminal forecourt** |
+| ![Airport entrance](gallery/06-Airport-entrance.png) | ![Terminal forecourt](gallery/07-Forecourt.png) |
+| **Check-in hall** | **Departures** |
+| ![Check-in hall](gallery/01-Check-in.png) | ![Departures](gallery/09-Departures.png) |
+| **Waiting area** | **Salon Saint-Louis** |
+| ![Waiting area](gallery/08-Waiting-area.png) | ![Salon Saint-Louis](gallery/02-Salon.png) |
+| **Control tower** | **Rescue station** |
+| ![Control tower](gallery/05-Control-tower.png) | ![Rescue station](gallery/04-Rescue-station.png) |
+| **Check-in at night** | **Apron at night** |
+| ![Check-in at night](gallery/13-Night-check-in.png) | ![Apron at night](gallery/12-Night-apron.png) |
 
 ## Credits
 
