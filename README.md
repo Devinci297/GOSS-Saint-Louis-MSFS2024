@@ -2,17 +2,23 @@
 
 **Ousmane Masseck Ndiaye International Airport** for Microsoft Flight Simulator 2024 on PC
 
-[Download the scenery ZIP](https://github.com/Devinci297/GOSS-Saint-Louis-MSFS2024/releases/download/v0.1.17/GOSS-Saint-Louis-MSFS2024-0.1.17.zip) · [Release notes](https://github.com/Devinci297/GOSS-Saint-Louis-MSFS2024/releases/tag/v0.1.17) · [SHA-256](SHA256.txt)
+[Download the scenery ZIP](https://github.com/Devinci297/GOSS-Saint-Louis-MSFS2024/releases/download/v0.1.18/GOSS-Saint-Louis-MSFS2024-0.1.18.zip) · [Release notes](https://github.com/Devinci297/GOSS-Saint-Louis-MSFS2024/releases/tag/v0.1.18) · [SHA-256](SHA256.txt)
 
 ![Saint-Louis International Airport seen from the apron](gallery/03-Terminal.png)
 
 Choose **GOSS** in the flight planner and start at one of the three numbered stands. Across the apron, the glass terminal looks into the check-in hall. Inside, four counters face the queue lanes. Follow the windows toward the wood-paneled Salon Saint-Louis to find passengers waiting for departure.
 
-The scenery includes runway 18/36, taxi routes and apron markings, a furnished control tower, the rescue station and the terminal forecourt. R17 adds two intermediate terminal models to keep the interior visible farther away. The floodlight heads have illuminated lenses and native MSFS night flares.
+The scenery includes runway 18/36, taxi routes and apron markings, a furnished control tower, the rescue station and the terminal forecourt. Two intermediate terminal models keep the interior visible farther away. The floodlight heads have illuminated lenses and native MSFS night flares.
+
+## Changes in 0.1.18
+
+The orange-vested agent now stands on the raised walkway outside the terminal. The update also reduces the number of overlapping terminal lights and pairs the apron floodlights into eight wider beams. All 44 outdoor lamp faces retain their night flares.
+
+We observed brief black rectangles at night with the Jetson ONE at GOSS. The cause is still under investigation.
 
 ## Installation
 
-1. Close MSFS 2024 and download **GOSS-Saint-Louis-MSFS2024-0.1.17.zip** from the release assets. GitHub’s automatic source archives only contain the release page files.
+1. Close MSFS 2024 and download **GOSS-Saint-Louis-MSFS2024-0.1.18.zip** from the release assets. GitHub’s automatic source archives only contain the release page files.
 2. Move any previous copy of this GOSS package out of Community. Extract the **fsas-airport-goss-saint-louis** folder directly into Community.
 3. Check that the path ends in `Community/fsas-airport-goss-saint-louis/manifest.json`, with `layout.json` beside it.
 4. Restart the simulator and search for **GOSS** or **Saint-Louis**.
